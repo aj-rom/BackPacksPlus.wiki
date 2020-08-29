@@ -21,3 +21,4 @@ In this example, let's say we are trying to translate to **Spanish**.
 
 ## How To contribute
 Join the [Discord](https://discord.gg/s6v8BVH) and PM me **CoachLuck** with the language you would like to translate.
+Or simply make a pull request via GitHub with the changes to the languages/<Language>/messages.yml & config.yml. I will then merge them into the project and create the .zip for the language.
