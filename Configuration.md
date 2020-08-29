@@ -1,5 +1,14 @@
+### Nestable BackPacks
+Enable or disable backpacks being able to store into other backpacks
+#### How to Enable/Disable
+* Turn `General.NestableBackPack` to `true` or `false`
+### BackPackLimiter - BETA
+Allows you to limit the number of backpacks a player can carry in their inventory at once.
+#### How to Enable
+* Turn `General.BackPackLimiter.Enabled` to `true`
+* Change `General.BackPackLimiter.Repeat`to your desired repeat interval, default _20 ticks_ = _1 second_
+* View how to assign permissions to players for this [here](https://github.com/CoachLuck/BackPacksPlus/wiki/Permissions#backpacklimiter---beta).
 ### Default Settings
-
 ```Yaml
 # Configuration Version - DO NOT CHANGE
 Config-Version: 1
