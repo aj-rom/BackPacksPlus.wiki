@@ -9,7 +9,7 @@
 * In order for a player to **use** a backpack they must have the permission as follows: `backpack.use.<BackPack>`
 * In order for a player to **craft** a backpack they must have the permission as definied in the config.
 
-### BackPackLimiter - BETA
+### BackPackLimiter - BETA (Only if enabled in config.yml)
 * To bypass checking for excess BackPacks use `backpacks.limit.*`
 * To set a limit for a group of players, use `backpacks.limit.<NumberOfBackPacks>`
 * For example, a player with `backpacks.limit.4` would only be able to carry 4 backpacks in their inventory at a time.
