@@ -1,7 +1,3 @@
-### Nestable BackPacks
-Enable or disable backpacks being able to store into other backpacks
-#### How to Enable/Disable
-* Turn `General.NestableBackPack` to `true` or `false`
 ### BackPackLimiter - BETA
 Allows you to limit the number of backpacks a player can carry in their inventory at once.
 #### How to Enable
@@ -11,15 +7,12 @@ Allows you to limit the number of backpacks a player can carry in their inventor
 ### Default Settings
 ```Yaml
 # Configuration Version - DO NOT CHANGE
-Config-Version: 1
+Config-Version: 2
 
 # Whether or not to check if the plugin is out of date
 # Only checks once on startup
 Check-For-Update: true
 General:
-  # Whether or not to allow backpacks to be stored within other backpacks.
-  # Feel free to change this whenever and can be applied with /bpp reload
-  NestableBackPack: true
 
   # Whether or not to limit the number of backpacks players can carry at once.
   # Requires Restart to take effect.
@@ -52,9 +45,6 @@ BackPacks:
       - "&8&m                                      "
     # Whether or not to make the backpack glow
     Enchanted: true
-    
-    # The permission to craft the backpack
-    Permission: "backpack.basic"
 
     # The size of the backpack (Must be 9, 18, 27, 36, or 45)
     Size: 18
@@ -87,7 +77,6 @@ BackPacks:
       - " &7Click me to open this &dBackPack"
       - "&8&m                                      "
     Enchanted: true
-    Permission: "backpack.advanced"
     Size: 27
     Recipe:
       Shape:
@@ -110,7 +99,6 @@ BackPacks:
       - " &7Click me to open this &dBackPack"
       - "&8&m                                      "
     Enchanted: true
-    Permission: "backpack.mega"
     Size: 45
     Recipe:
       Shape:
