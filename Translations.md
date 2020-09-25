@@ -11,7 +11,6 @@ In this example, let's say we are trying to translate to **Spanish**.
 
 ### Warning
 * If the language files are in English that means they have **not** been translated yet.
-* This will not reset names/lores of existing backpacks
 
 ### Resetting Messages
 1. Simply delete the `config.yml` and `messages.yml`
