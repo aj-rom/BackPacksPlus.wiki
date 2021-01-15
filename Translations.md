@@ -1,20 +1,10 @@
 ## Selecting Your language
 In this example, let's say we are trying to translate to **Spanish**.
-1. Navigate to the [languages](https://github.com/CoachLuck/BackPacksPlus/tree/master/languages) directory.
-2. Find the folder with associated name. In this case: [Spanish](https://github.com/CoachLuck/BackPacksPlus/tree/master/languages/Spanish)
-3. Download the [.zip file](https://github.com/CoachLuck/BackPacksPlus/blob/master/languages/Spanish/Spanish.zip).
-
-### Applying Your Selected Language
-4. Unzip the downloaded folder
-5. Move the `config.yml` and `messages.yml` files to the `plugins/BackPacksPlus` directory.
-6. Run `/bpp reload` or **restart** your server.
-
-### Warning
-* If the language files are in English that means they have **not** been translated yet.
+1. Navigate to the [lang](https://github.com/CoachLuck/BackPacksPlus/tree/rework/src/main/resources/lang) directory. To find your desired language.
+2. Since the ISO code for Spanish is `es`, we then change our `Language` to `Langauge: 'es'` in the `config.yml`
 
 ### Resetting Messages
-1. Simply delete the `config.yml` and `messages.yml`
-2. Run `/bpp reload` or **restart** your server.
+1. Run `/bpp reload` or **restart** your server.
 
 ***
 
