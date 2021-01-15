@@ -22,6 +22,7 @@ Basic:
     - "&8&m                                      "
     - " &7Click me to open this &dBackPack"
     - "&8&m   
+
   # True adds a glow effect to most items (some work for custom textures)                                   "
   Enchanted: true
 
