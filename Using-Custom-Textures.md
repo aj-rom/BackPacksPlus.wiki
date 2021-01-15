@@ -6,5 +6,16 @@ Next insert the desired textures link.
 ```Yaml
     Material: "PLAYER_HEAD"
     Texture: "http://textures.minecraft.net/texture/<YOURCUSTOMTEXTUREID>"
-    CustomData:
+```
+or
+
+```Yaml
+    Material: "CUSTOM"
+    Texture: "http://textures.minecraft.net/texture/<YOURCUSTOMTEXTUREID>"
+```
+or
+
+```Yaml
+    Material: "SKULL"
+    Texture: "http://textures.minecraft.net/texture/<YOURCUSTOMTEXTUREID>"
 ```
