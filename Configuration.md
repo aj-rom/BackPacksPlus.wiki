@@ -9,6 +9,9 @@ Allows you to limit the number of backpacks a player can carry in their inventor
 # Configuration Version - DO NOT CHANGE
 Config-Version: 3
 
+# Suppoted Languaged - https://github.com/CoachLuck/BackPacksPlus/tree/rework/src/main/resources/lang)
+Languag: "en"
+
 # Whether or not to check if the plugin is out of date
 # Only checks once on startup
 Check-For-Update: true
