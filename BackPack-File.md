@@ -1,10 +1,177 @@
+# The BackPack Key 
+These keys are what are searchable by /bpp <backpack> <player> <amt>
+
+```Yaml
+Basic:
+Advancd:
+Mega: 
+EnderPack:
+```
+
+# Adding attributes
+**REQUIRED**: `Name`, `Title`, `Material`, `Lore`, `Whitelist`, `Blacklist`, `Recipe.Shape`, `Recipe.Materials`
+
+**Optional**: `EnderChest`. `Texture`, `Enchanted`
+
+## Name Attribute
+This is used for the name of the backpack in /bpp and the item itself.
+```Yaml
+Basic:
+  Name: "&cBasic Backpack"
+Advanced: 
+  Name: "&eAdvanced Backpack"
+etc...
+
+```
+
+## Title Attribute
+This is the title of the inventory that opens when you right click the backpack.
+
+This excludes backpacks with `EnderChest: true`
+```Yaml
+Basic:
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack
+```
+
+## Material Attribute
+This sets the material of the backpack item, or lets you make a custom textured one.
+
+Can be set too any material, if you want custom textures, add a `Texture` key with the link to the texture. 
+```Yaml
+Basic:
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  
+  # For custom textures you can set it to ( PLAYER_HEAD, SKULL, or CUSTOM )
+  Material: "CUSTOM"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+```
+
+## Lore Attribute
+Sets the lore of the backpack while in hand.
+
+```Yaml
+Basic:
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  Material: "CUSTOM"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+  
+  # Lore: [] for no lore
+  Lore: 
+    - "&cClick me to open"
+```
+
+## Enchanted
+Whether or not to make the item glow, this sometimes doesn't work for custom textured items.
+
+```Yaml
+Basic:
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  Material: "CUSTOM"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+  
+  # Lore: [] for no lore
+  Lore: 
+    - "&cClick me to open"
+
+  # Enchanted: true - makes it glow, false - makes it normal
+  Enchanted: true
+```
+
+## Whitelist / Blacklist
+Whitelist allows only those items to be stored within the backpack or undertest.
+
+Blacklist doesn't allow any of the items listed within the backpack or enderchst.
+
+```Yaml
+Basic:
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  Material: "CUSTOM"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+  Lore: 
+    - "&cClick me to open"
+  Enchanted: true
+  # Whitelist/Blacklist: [ ] - no White/black list
+  Whitelist:
+   - "DIAMOND_BL_CK"
+  Blacklist: [ ]
+```
+
+## Crafting recipes
+Handles how the backpack could be crafted.
+
+This requires the `Recipe.Shape` and `Recipe.Materials` section to be filled out/.
+
+```Yaml
+Basic:
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  Material: "CUSTOM"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+  Lore: 
+    - "&cClick me to open"
+  Enchanted: true
+  # Whitelist/Blacklist: [ ] - no White/black list
+  Whitelist:
+   - "DIAMOND_BLOCK"
+  Blacklist: []
+  Recipe:
+
+    # Shape of what you would place in the crafting table
+    Shape:
+      - "LLL"
+      - "LCL"
+      - "LLL"
+
+    # The materials included from above characters in the recipe.
+    Materials:
+      L: "LEATHER"
+      C: "CHEST"
+```
+
+## Enderchest Comaptible
+```Yaml
+Basic:
+  # Add this and set it to true
+  EnderChest: true
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  Material: "CUSTOM"
+  Texture: "http://textures.minecraft.net/texture/8351e505989838e27287e7afbc7f97e796cab5f3598a76160c131c940d0c5"
+  Lore: 
+    - "&cClick me to open"
+  Enchanted: true
+  # Whitelist/Blacklist: [ ] - no White/black list
+  Whitelist:
+   - "DIAMOND_BLOCK"
+  Blacklist: []
+  Recipe:
+
+    # Shape of what you would place in the crafting table
+    Shape:
+      - "LLL"
+      - "LCL"
+      - "LLL"
+
+    # The materials included from above characters in the recipe.
+    Materials:
+      L: "LEATHER"
+      C: "CHEST"
+```
+
+# A complete backpacks.yml file
+
 ```Yaml
 # This is the default layout for the backpacks.yml file
 
 # Key - Allows for searching of the backpack in /bpp give
 Basic:
 
-  # The name of the backpack, to be displayd in chat
+  # The name of the backpack, to be displayed in chat
   Name: "&c&lBackPack+"
 
   # The title of the backpack inventory
