@@ -10,4 +10,4 @@ In this example, let's say we are trying to translate to **Spanish**.
 
 ## How To contribute
 Join the [Discord](https://discord.gg/s6v8BVH) and PM me **CoachLuck** with the language you would like to translate.
-Or simply make a pull request via GitHub with the changes to the `languages/<Language>/messages.yml` & `config.yml`. I will then merge them into the project and create the .zip for the language.
+Or simply make a pull request via GitHub with the changes to the [lang folder](https://github.com/CoachLuck/BackPacksPlus/tree/master/src/main/resources/lang) using the correct language code found [here](https://developers.google.com/admin-sdk/directory/v1/languages). I will then merge them into the project and create the .zip for the language.
