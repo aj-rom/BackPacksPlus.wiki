@@ -1,3 +1,5 @@
+In order for non-op to use the plugin you must have a permissions plugin installed. I recommend [LuckPerm](https://luckperms.net/). And then follow the guide on how to add the following permissions.
+
 | Command | Permission | Description |
 |---|---|---|
 |/bpp|backpacksplus.use|Allow the player to see their currently available backpacks.|
