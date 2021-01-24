@@ -82,9 +82,8 @@ Basic:
 ```
 
 ## Whitelist / Blacklist
-Whitelist allows only those items to be stored within the backpack or enderchest.
-
-Blacklist doesn't allow any of the items listed within the backpack or enderchest.
+* **Whitelist** allows only those items to be stored within the backpack or enderchest.
+* **Blacklist** prevents items from being stored inside the backpack or enderchest.
 
 ```Yaml
 Basic:
@@ -133,7 +132,7 @@ Basic:
       C: "CHEST"
 ```
 
-## Enderchest Comaptible
+## EnderChest Compatible
 ```Yaml
 Basic:
   # Add this and set it to true
