@@ -82,9 +82,9 @@ Basic:
 ```
 
 ## Whitelist / Blacklist
-Whitelist allows only those items to be stored within the backpack or undertest.
+Whitelist allows only those items to be stored within the backpack or enderchest.
 
-Blacklist doesn't allow any of the items listed within the backpack or enderchst.
+Blacklist doesn't allow any of the items listed within the backpack or enderchest.
 
 ```Yaml
 Basic:
