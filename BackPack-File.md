@@ -9,9 +9,9 @@ EnderPack:
 ```
 
 # Adding attributes
-**REQUIRED**: `Name`, `Title`, `Material`, `Lore`, `Whitelist`, `Blacklist`, `Recipe.Shape`, `Recipe.Materials`
+**REQUIRED**: [Name](#name-attribut), [Title](#title-attribute), [Material](#material-attribute), [Lore](#lore-attribute), [Whitelist and BlackList](#whitelist-and-blacklist), [Recipe.Shape](#crafting-recipes), `Recipe.Materials`
 
-**Optional**: `EnderChest`. `Texture`, `Enchanted`
+**Optional**: `EnderChest`. `Texture`, `Enchanted`, `CustomModelData`
 
 ## Name Attribute
 This is used for the name of the backpack in /bpp and the item itself.
@@ -81,7 +81,7 @@ Basic:
   Enchanted: true
 ```
 
-## Whitelist / Blacklist
+## Whitelist and Blacklist
 * **Whitelist** allows only those items to be stored within the backpack or enderchest.
 * **Blacklist** prevents items from being stored inside the backpack or enderchest.
 
@@ -160,6 +160,15 @@ Basic:
     Materials:
       L: "LEATHER"
       C: "CHEST"
+```
+
+## Custom Model Data
+To disable custom data just remove it from the list, to enable just add it and set it to your desired material with the matching value.
+```Yaml
+  Name: "&cBasic BackPack
+  Title: "&4&lBasic BackPack 
+  Material: "DIRT"
+  CustomData: 1
 ```
 
 # A complete backpacks.yml file
