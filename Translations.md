@@ -1,6 +1,6 @@
 ## Selecting Your language
 In this example, let's say we are trying to translate to **Spanish**.
-1. Navigate to the [lang](https://github.com/aj-rom/BackPacksPlus/tree/rework/src/main/resources/lang) directory. To find your desired language.
+1. Navigate to the [lang](https://github.com/aj-rom/BackPacksPlus/tree/main/src/main/resources/lang) directory. To find your desired language.
 2. Since the ISO code for Spanish is `es`, we then change our `Language` to `Langauge: 'es'` in the `config.yml`
 
 ### Resetting Messages
