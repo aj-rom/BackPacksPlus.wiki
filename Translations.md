@@ -3,6 +3,14 @@ In this example, let's say we are trying to translate to **Spanish**.
 1. Navigate to the [lang](https://github.com/aj-rom/BackPacksPlus/tree/master/src/main/resources/lang) directory. To find your desired language.
 2. Since the ISO code for Spanish is `es`, we then change our `Language` to `Langauge: 'es'` in the `config.yml`
 
+### Currently Supported Languages
+* English (en)
+* Spanish (es)
+* Chinse (zh)
+* German (de)
+* Turkish (tr)
+* Portuguese (pt-br)
+
 ### Resetting Messages
 1. Run `/bpp reload` or **restart** your server.
 
