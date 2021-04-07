@@ -6,7 +6,7 @@ In this example, let's say we are trying to translate to **Spanish**.
 ### Currently Supported Languages
 * English (en)
 * Spanish (es)
-* Chiense (zh)
+* Chinese (zh)
 * German (de)
 * Turkish (tr)
 * Portuguese (pt-br)
